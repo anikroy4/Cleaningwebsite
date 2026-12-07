@@ -9,7 +9,8 @@ import TrustSections from './components/TrustSections'
 import { Helmet } from 'react-helmet-async'
 
 export default function App() {
-  if (window.location.pathname === '/admin') {
+  const pathname = window.location.pathname.replace(/\/+$/, '') || '/'
+  if (pathname === '/admin') {
     return (
       <>
         <Helmet>
